@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrella fugaz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Estrella fugaz</h1>
+        <div id="canvas-container" style="margin: 20px auto; text-align: center;"></div>
+        <a href="index.html" class="button">Regresar</a>
+    </div>
+    <script>
+        let xPos = 10;
+        let yPos = 250;
+        let largoe = 0;
+        let anchoe = 180;
+        let estrellas = 10;
+        let luna = 50;
+        function setup() {
+            let canvas = createCanvas(400, 400);
+            canvas.parent('canvas-container');
+        }
+        function draw() {
+            background(23, 31, 82);
+            fill(243, 255, 15);
+            ellipse(xPos, yPos, 10, 10);
+            ellipse(360,30,luna, luna);
+            fill(247, 244, 244);
+            ellipse(100,50, estrellas, estrellas);
+            ellipse(200,70, estrellas, estrellas);
+            ellipse(100,50, estrellas, estrellas);
+            ellipse(70,130, estrellas, estrellas);
+            ellipse(100,230, estrellas, estrellas);
+            ellipse(300,230, estrellas, estrellas);
+            ellipse(250,160, estrellas, estrellas);
+            ellipse(130,180, estrellas, estrellas);
+            ellipse(300,120, estrellas, estrellas);
+            noStroke();
+            fill(0, 0, 0);
+            rect(largoe, anchoe + 69, 70, 150);
+            rect(largoe + 70, anchoe + 29, 70, 190);
+            xPos += 2;
+            yPos += -1;
+        }
+    </script>
+</body>
+</html>
